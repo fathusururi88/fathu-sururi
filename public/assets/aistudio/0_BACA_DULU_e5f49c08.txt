@@ -1,0 +1,30 @@
+WEBSITE PRIBADI UST. FATHU SURURI: CARA PAKAI DI GOOGLE AI STUDIO
+
+PENTING: ekstrak ZIP ini dulu. Jangan unggah ZIP-nya langsung ke AI Studio,
+karena dukungannya terhadap ZIP tidak konsisten.
+
+1. Klik kanan ZIP > Extract All.
+2. Buka aistudio.google.com lalu masuk ke menu Build.
+3. Buka 1_PROMPT_UTAMA.md dengan Notepad. Tekan Ctrl+A, Ctrl+C,
+   lalu tempel (Ctrl+V) di kotak prompt AI Studio.
+4. Klik tanda + (Add files), pilih semua 9 foto dari folder "foto".
+5. Kirim, lalu tunggu sampai pratinjau muncul.
+6. Bila foto tidak tampil: unggah foto lewat panel file di tab kode,
+   lalu kirim Prompt A dari 2_PROMPT_LANJUTAN.md.
+7. Lengkapi riwayat pendidikan dan lainnya dengan Prompt B sampai D.
+
+YANG PERLU USTADZ PERIKSA SEBELUM WEBSITE TAYANG
+[ ] Nomor WhatsApp 0823-8070-9088 (nomor pendaftaran pondok).
+    Ganti di prompt bila ingin memakai nomor lain.
+[ ] Tiga tulisan di bagian Catatan. Naskahnya disusun dari draf unggahan
+    Facebook dan pengantar buku Syarah Taqrib, dan akan tampil atas nama Ustadz.
+[ ] Silsilah KH. Muhammad Fuad Abdurrahman (diambil dari buku profil yayasan).
+[ ] Kalimat utama di Hero (usulan, bukan kutipan Ustadz).
+
+DATA YANG BELUM DITEMUKAN (sengaja dikosongkan, tidak dikarang)
+[ ] Riwayat pendidikan: pesantren dan kampus S.H.I., beserta tahunnya
+[ ] Tahun mulai menjabat Ketua Yayasan
+[ ] Organisasi (misalnya NU/Ansor) dan jabatannya
+[ ] Penghargaan dan pelatihan
+[ ] Tautan Facebook, Instagram, atau YouTube pribadi
+[ ] Foto Ustadz saat mengajar atau berceramah
